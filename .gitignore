@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Local dev database & runtime artifacts
+.mysql_data/
+*.log
+
+# Large raw datasets or temporary ML artifacts (keep trained models & dataset docs tracked)
+ml/datasets/raw/*.zip
+ml/reports/*.png
+
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local environment files
+.env.*
+!.env.example
+
