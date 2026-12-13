@@ -1,3 +1,4 @@
+
 # Hotel Food Intelligence & Waste Management System
 
 An internal single-property hotel operations, food wastage tracking, analytics, and ML-driven food preparation intelligence platform.
@@ -69,4 +70,8 @@ npm run build
 cp .env.example .env
 docker compose up --build -d
 ```
+
+
+# hotel-food-intelligence-system
+Machine Learning-powered Hotel Food Demand Forecasting and Waste Management System using React, FastAPI, MySQL and Python.
 
